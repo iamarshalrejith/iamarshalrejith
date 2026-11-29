@@ -24,27 +24,21 @@
 
 <!-- SOCIAL LINKS -->
 <p>
-  <a href="https://www.linkedin.com/in/arshal-rejith17/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/arshalrejith/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://github.com/iamarshalrejith">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://wedcraft.in">
-    <img src="https://img.shields.io/badge/WedCraft-Live%20SaaS-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:iamarshalrejith@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<!-- PROFILE METRICS -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=iamarshalrejith&label=Profile%20Views&color=6366f1&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/iamarshalrejith?label=Followers&style=flat-square&color=6366f1"/>
+ <a href="https://www.linkedin.com/in/arshal-rejith17/">
+  <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat&logo=linkedin&logoColor=60a5fa" alt="LinkedIn"/>
+</a>
+<a href="https://leetcode.com/u/arshalrejith/">
+  <img src="https://img.shields.io/badge/LeetCode-0f172a?style=flat&logo=leetcode&logoColor=fbbf24" alt="LeetCode"/>
+</a>
+<a href="https://github.com/iamarshalrejith">
+  <img src="https://img.shields.io/badge/GitHub-0f172a?style=flat&logo=github&logoColor=e2e8f0" alt="GitHub"/>
+</a>
+<a href="https://wedcraft.in">
+  <img src="https://img.shields.io/badge/WedCraft-312e81?style=flat&logo=vercel&logoColor=a5b4fc" alt="WedCraft"/>
+</a>
+<a href="mailto:iamarshalrejith@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0f172a?style=flat&logo=gmail&logoColor=93c5fd" alt="Email"/>
+</a>
 </p>
 
 <br/>
