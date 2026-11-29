@@ -1,27 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4338ca,100:6366f1&height=250&section=header&text=Arshal%20Rejith%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20Developer%20•%20SaaS%20Builder%20•%20AI%2FML%20Engineer&descAlignY=52&descSize=18"/>
+<!-- CUSTOM HERO BANNER -->
+<img
+  src="./github-banner.png"
+  alt="Arshal Rejith S - Software Engineer"
+  width="1200"
+/>
 
+<!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=750&separator=%3B&lines=Welcome+to+my+GitHub+Universe%3BFinal+Year+CS+Undergrad+%40+Shiv+Nadar+University%3BSole+Developer+of+WedCraft+%E2%80%94+a+Live+SaaS+Product%3BBuilding+with+AI%2C+RAG+%26+Full+Stack+Systems%3BI+Ship.+I+Market.+I+Iterate."
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=818CF8&center=true&vCenter=true&width=800&lines=I+Build+and+Ship+Production+Software.;Independent+SaaS+Builder+%7C+WedCraft.;Engineering+Backend+%26+Distributed+Systems.;Exploring+LLMs%2C+RAG+%26+Agentic+Systems.;From+Ideas+to+Production+%E2%80%94+I+Build."
     alt="Typing SVG"
   />
 </a>
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/in/arshal-rejith17/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://leetcode.com/u/arshalrejith/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="mailto:iamarshalrejith@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://wedcraft.in"><img src="https://img.shields.io/badge/WedCraft-Live%20Product-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<!-- PROFESSIONAL TAGLINE -->
+<p>
+  Building products, engineering systems, and turning ideas into production-ready software.
+</p>
+
+<!-- SOCIAL LINKS -->
+<p>
+  <a href="https://www.linkedin.com/in/arshal-rejith17/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/arshalrejith/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://github.com/iamarshalrejith">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://wedcraft.in">
+    <img src="https://img.shields.io/badge/WedCraft-Live%20SaaS-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:iamarshalrejith@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<!-- PROFILE METRICS -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=iamarshalrejith&label=Profile%20Views&color=6366f1&style=flat-square"/>
+  <img src="https://img.shields.io/github/followers/iamarshalrejith?label=Followers&style=flat-square&color=6366f1"/>
+</p>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=iamarshalrejith&label=Profile%20Views&color=6366f1&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/iamarshalrejith?label=Followers&style=flat-square&color=6366f1"/>
+<sub>B.Tech CSE (IoT) · Shiv Nadar University Chennai · Class of 2027</sub>
 
 </div>
+
+
 
 <br/>
 
