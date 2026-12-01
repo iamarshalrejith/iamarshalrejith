@@ -51,41 +51,31 @@
 
 <br/>
 
+
 ## About Me
 
-```yaml
-name: Arshal Rejith S
-role: Software Engineer | Full Stack Developer | AI Engineer
+Hey! I'm **Arshal Rejith S**, a final-year Computer Science undergraduate specializing in IoT at Shiv Nadar University, Chennai.
 
-education: B.Tech CSE (IoT) @ Shiv Nadar University, Chennai
-graduation: 2027
-location: Chennai, India | Open to opportunities
+I'm passionate about building software end-to-end — from designing backend architectures and distributed systems to developing AI-powered applications and launching full-stack products.
 
-what_i_do:
-  - Build and ship full-stack products from idea to production
-  - Design backend systems, APIs, and distributed applications
-  - Explore practical applications of Generative AI and RAG
-  - Turn real-world problems into usable software
+### What I Enjoy Building
 
-featured_work:
-  - WedCraft: Independently built and launched a SaaS product
-  - GoOrbit: Built a peer-to-peer file storage system in Go
-  - DownX: Developed an AI-powered inclusive learning platform
-  - StayAI: Built a RAG-powered hospitality assistant during my internship
+- Full-stack applications and production-ready SaaS products.
+- Backend systems, APIs and distributed applications.
+- AI-powered applications using LLMs, RAG and agentic workflows.
+- Systems that solve real-world engineering problems.
 
-currently_exploring:
-  - Distributed Systems & System Design
-  - Go and Backend Engineering
-  - LLM Applications, RAG & Agentic Workflows
-  - Building scalable software products
+### Currently Exploring
 
-mindset: >
-  I enjoy understanding how things work under the hood,
-  building things from scratch, and shipping software
-  that solves actual problems.
-```
+- Distributed Systems & System Design
+- Go, Java and Backend Engineering
+- Generative AI, RAG & Agentic Systems
+- Low-level Systems & Operating Systems
+
+I believe in learning by building, experimenting, debugging and shipping real software.
 
 <br/>
+
 
 
 ## Featured Projects
