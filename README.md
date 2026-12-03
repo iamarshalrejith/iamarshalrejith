@@ -78,178 +78,87 @@ I believe in learning by building, experimenting, debugging and shipping real so
 
 
 
+
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 💍 WedCraft — Wedding Invitation SaaS
 
-<h3>
-  <a href="https://wedcraft.in">💍 WedCraft</a>
-</h3>
+**A full-stack SaaS platform for creating and managing digital wedding invitations.**
 
-<strong>Production SaaS · Solo Developer</strong>
+I independently designed, developed and launched WedCraft, building the complete experience from authentication and payments to invitation customization and RSVP management.
 
-<p>
-  Built and launched a full-stack wedding invitation SaaS platform,
-  enabling users to create personalized digital invitations,
-  manage RSVPs, and handle payments.
+**Live Project:** [wedcraft.in](https://wedcraft.in)  
+**Source Code:** [GitHub Repository](https://github.com/iamarshalrejith/WedCraft)
+
+#### Product Showcase
+
+**01. Discover WedCraft**
+
+Explore the platform and its invitation creation experience.
+
+<p align="center">
+  <img src="./assets/wedcraft/home.jpg" width="100%" alt="WedCraft homepage"/>
 </p>
 
-<strong>Key Engineering Work</strong>
-<ul>
-  <li>Designed and developed 23+ customizable invitation templates.</li>
-  <li>Implemented JWT authentication and Google OAuth.</li>
-  <li>Integrated Razorpay payments with HMAC signature verification.</li>
-  <li>Built RSVP management, QR codes, and an admin dashboard.</li>
-  <li>Developed subscription-based monetization workflows.</li>
-</ul>
+**02. Browse Invitation Designs**
 
-<strong>Tech Stack</strong>
-<p>
-  <code>Next.js 15</code>
-  <code>TypeScript</code>
-  <code>MongoDB</code>
-  <code>Razorpay</code>
-  <code>Cloudinary</code>
+Choose from a collection of customizable wedding invitation templates.
+
+<p align="center">
+  <img src="./assets/wedcraft/catalog.jpg" width="100%" alt="WedCraft invitation catalogue"/>
 </p>
 
-<p>
-  <a href="https://wedcraft.in">🌐 Live Product</a> •
-  <a href="https://github.com/iamarshalrejith/WedCraft">📂 Source Code</a>
+**03. Preview Your Invitation**
+
+Preview the invitation design before customizing and sharing it.
+
+<p align="center">
+  <img src="./assets/wedcraft/preview_template.jpg" width="100%" alt="WedCraft invitation template preview"/>
 </p>
 
-</td>
+#### Key Features
 
-<td width="50%" valign="top">
+- Customizable wedding invitation templates
+- Secure authentication with JWT and Google OAuth
+- Razorpay payment integration with signature verification
+- RSVP management and QR code generation
+- Admin dashboard and subscription workflows
+- Cloudinary-powered image management
 
-<h3>
-  <a href="https://github.com/iamarshalrejith/GoOrbit">🌐 GoOrbit</a>
-</h3>
+**Tech Stack:** Next.js 15 · TypeScript · MongoDB · Razorpay · Cloudinary
 
-<strong>Distributed Systems · Peer-to-Peer Storage</strong>
+---
 
-<p>
-  Engineered a decentralized peer-to-peer file storage system
-  in Go, focusing on network communication, concurrent execution,
-  content-addressable storage, and secure file handling.
-</p>
+### 🌐 GoOrbit — Peer-to-Peer File Storage
 
-<strong>Key Engineering Work</strong>
-<ul>
-  <li>Implemented custom TCP-based peer communication.</li>
-  <li>Built peer discovery and RPC-based communication.</li>
-  <li>Designed content-addressable storage using SHA-1 hashing.</li>
-  <li>Used goroutines, channels, and mutexes for concurrency.</li>
-  <li>Integrated AES-CTR encryption for file protection.</li>
-</ul>
+A distributed file storage system built from scratch using Go, TCP networking and concurrent peer communication.
 
-<strong>Tech Stack</strong>
-<p>
-  <code>Go</code>
-  <code>TCP</code>
-  <code>RPC</code>
-  <code>Goroutines</code>
-  <code>AES</code>
-</p>
+- Peer-to-peer file sharing using TCP and RPC
+- Content-addressable storage using SHA-1
+- Concurrent operations using goroutines, channels and mutexes
+- AES-CTR encryption for file security
 
-<p>
-  <a href="https://github.com/iamarshalrejith/GoOrbit">📂 Source Code</a>
-</p>
+**Tech Stack:** Go · TCP · RPC · Concurrency · Cryptography
 
-</td>
-</tr>
+[View Repository](https://github.com/iamarshalrejith/GoOrbit)
 
-<tr>
-<td width="50%" valign="top">
+---
 
-<h3>
-  <a href="https://github.com/iamarshalrejith/StayAI">🤖 StayAI</a>
-</h3>
+### 🤖 StayAI — AI-Powered Hospitality Assistant
 
-<strong>AI Engineering · Infosys Springboard Internship</strong>
+Developed during my Infosys Springboard Machine Learning Internship.
 
-<p>
-  Developed an AI-powered hospitality assistant that answers
-  guest queries using Retrieval-Augmented Generation (RAG)
-  and multi-agent orchestration.
-</p>
+An AI-powered assistant that helps tourists discover nearby destinations and explore tourism information through conversational interactions.
 
-<strong>Key Engineering Work</strong>
-<ul>
-  <li>Implemented document-based knowledge retrieval using RAG.</li>
-  <li>Built multi-agent workflows using CrewAI.</li>
-  <li>Integrated LangChain and Groq for LLM-powered responses.</li>
-  <li>Used ChromaDB for vector-based knowledge retrieval.</li>
-  <li>Developed API and interactive application layers.</li>
-</ul>
+- Retrieval-Augmented Generation (RAG) pipeline
+- Tourism knowledge retrieval using ChromaDB
+- Agent workflows using CrewAI and LangChain
+- Conversational AI powered by Groq
 
-<strong>Results</strong>
-<p>
-  Reported 35% reduction in query resolution time and
-  90%+ accuracy in testing.
-</p>
+**Tech Stack:** Python · FastAPI · RAG · LangChain · CrewAI · ChromaDB
 
-<strong>Tech Stack</strong>
-<p>
-  <code>Python</code>
-  <code>LangChain</code>
-  <code>CrewAI</code>
-  <code>Groq</code>
-  <code>ChromaDB</code>
-  <code>FastAPI</code>
-</p>
+[View Repository](https://github.com/iamarshalrejith/StayAI)
 
-<p>
-  <a href="https://github.com/iamarshalrejith/StayAI">📂 Source Code</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>
-  <a href="https://github.com/iamarshalrejith/DownX">♿ DownX</a>
-</h3>
-
-<strong>AI for Accessibility · Inclusive Learning</strong>
-
-<p>
-  Developed an AI-powered inclusive learning platform
-  designed for students with Down syndrome, combining
-  adaptive learning experiences with real-time gesture interaction.
-</p>
-
-<strong>Key Engineering Work</strong>
-<ul>
-  <li>Integrated Gemini API for AI-powered adaptive content.</li>
-  <li>Implemented real-time gesture interaction using MediaPipe.</li>
-  <li>Used TensorFlow.js for browser-based machine learning.</li>
-  <li>Developed interactive full-stack application workflows.</li>
-  <li>Focused on accessible, WCAG-compliant interface design.</li>
-</ul>
-
-<strong>Tech Stack</strong>
-<p>
-  <code>MongoDB</code>
-  <code>Express</code>
-  <code>React</code>
-  <code>Node.js</code>
-  <code>MediaPipe</code>
-  <code>TensorFlow.js</code>
-  <code>Gemini API</code>
-</p>
-
-<p>
-  <a href="https://github.com/iamarshalrejith/DownX">📂 Source Code</a>
-</p>
-
-</td>
-</tr>
-</table>
-
-
-<br/>
 
 ## Tech Stack
 
