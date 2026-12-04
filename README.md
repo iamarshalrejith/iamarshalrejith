@@ -160,6 +160,28 @@ An AI-powered assistant that helps tourists discover nearby destinations and exp
 [View Repository](https://github.com/iamarshalrejith/StayAI)
 
 
+## Engineering Highlights
+
+### 💳 Building Production-Ready SaaS — WedCraft
+- Implemented secure authentication using JWT and Google OAuth.
+- Integrated Razorpay payments with HMAC signature verification.
+- Built end-to-end workflows for subscriptions, invitation customization and RSVP management.
+- Developed and launched a SaaS product with real users.
+
+### 🌐 Exploring Distributed Systems — GoOrbit
+- Designed peer-to-peer communication using TCP and RPC.
+- Used goroutines, channels and mutexes for concurrent operations.
+- Implemented content-addressable storage using SHA-1.
+- Explored file encryption using AES-CTR.
+
+### 🧠 Engineering AI Applications — StayAI
+- Built a Retrieval-Augmented Generation (RAG) pipeline for tourism information.
+- Integrated document retrieval with conversational AI.
+- Experimented with agent workflows using CrewAI and LangChain.
+- Connected LLM-powered workflows through FastAPI and Groq.
+
+
+
 ## Tech Stack
 
 <div align="center">
